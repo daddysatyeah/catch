@@ -1,16 +1,14 @@
 # Catch
 
-**Copy anything. Forget nothing.**
-
-Catch keeps copied notes, screenshots, links and documents in a local library. It preserves original files and lets you search their words, concepts and supporting passages. The live browser edition is **0.2.2**. The published Windows portable build remains **0.2.1**, with opt-in clipboard monitoring and a tray.
+Catch is a local-first library for notes, screenshots, links and documents. Keep the original files and find them again using keyword search, optional semantic search and OCR. The live browser edition is **0.2.2**. The published Windows portable build remains **0.2.1**, with opt-in clipboard monitoring and a tray.
 
 [Open Catch](https://daddysatyeah.github.io/catch/) · [Windows 0.2.1 release](https://github.com/daddysatyeah/catch/releases/tag/v0.2.1)
 
-![Released 0.2.2 inbox with the professional showcase library](docs/showcase/showcase-inbox.png)
+![Catch 0.2.2 inbox](docs/showcase/showcase-inbox.png)
 
 ## Explore the showcase
 
-In the Phase 1 local build, new libraries start empty. Open **Settings → Demo library → Explore demo library** to load 45 example captures. The live 0.2.2 release also offers the demo from its welcome screen. The demo has readable PDFs, fictional receipts and travel records, original sample screenshots, work notes and links to their publishers.
+New local libraries start empty. Open **Settings → Demo library → Explore demo library** to load 45 example captures. The live 0.2.2 release also offers the demo from its welcome screen. The demo has readable PDFs, fictional receipts and travel records, original sample screenshots, work notes and links to their publishers.
 
 - Search **NBS-4821** to retrieve the studio receipt or **graded rubric** to find the retrieval guide's second page.
 - Install the optional MiniLM model in Settings to try **how can I make a model smaller?** in Semantic mode, see related captures, or suggest categories.
@@ -39,7 +37,7 @@ Open [the production-style preview](http://127.0.0.1:4280/catch/). The productio
 
 ## Optional browser accounts
 
-Phase 2 adds optional Google sign-in in configured builds. The existing local library remains available to guests. Each verified account has its own local library and search index. See the [Firebase setup and storage notes](docs/phase-2-accounts.md).
+Configured builds support optional Google sign-in. The existing local library remains available to guests. Each verified account has its own local library and search index. See the [Firebase setup and storage notes](docs/phase-2-accounts.md).
 
 ## Windows
 
